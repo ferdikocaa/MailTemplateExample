@@ -1,0 +1,6 @@
+@MailTemplateApi_HostAddress = http://localhost:5135
+
+GET {{MailTemplateApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

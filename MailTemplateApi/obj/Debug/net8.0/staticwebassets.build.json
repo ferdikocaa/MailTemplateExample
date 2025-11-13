@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "XCCa565RBvuIuao9mSHO24L1ElRlDwg9GkXah0/PLVY=",
+  "Source": "MailTemplateApi",
+  "BasePath": "_content/MailTemplateApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MailTemplateApi/wwwroot",
+      "Source": "MailTemplateApi",
+      "ContentRoot": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/",
+      "BasePath": "_content/MailTemplateApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/templates/hosgeldiniz.html",
+      "SourceId": "MailTemplateApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/",
+      "BasePath": "_content/MailTemplateApi",
+      "RelativePath": "templates/hosgeldiniz.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/templates/hosgeldiniz.html"
+    },
+    {
+      "Identity": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/templates/string.html",
+      "SourceId": "MailTemplateApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/",
+      "BasePath": "_content/MailTemplateApi",
+      "RelativePath": "templates/string.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/templates/string.html"
+    },
+    {
+      "Identity": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/templates/welcome-test.html",
+      "SourceId": "MailTemplateApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/",
+      "BasePath": "_content/MailTemplateApi",
+      "RelativePath": "templates/welcome-test.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/templates/welcome-test.html"
+    }
+  ]
+}

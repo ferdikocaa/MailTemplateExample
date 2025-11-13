@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/templates/hosgeldiniz.html",
+      "PackagePath": "staticwebassets/templates/hosgeldiniz.html"
+    },
+    {
+      "Id": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/templates/string.html",
+      "PackagePath": "staticwebassets/templates/string.html"
+    },
+    {
+      "Id": "/Users/ferdikocaa/RiderProjects/MailTemplateExample/MailTemplateApi/wwwroot/templates/welcome-test.html",
+      "PackagePath": "staticwebassets/templates/welcome-test.html"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.MailTemplateApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.MailTemplateApi.props",
+      "PackagePath": "build\\MailTemplateApi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.MailTemplateApi.props",
+      "PackagePath": "buildMultiTargeting\\MailTemplateApi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.MailTemplateApi.props",
+      "PackagePath": "buildTransitive\\MailTemplateApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
