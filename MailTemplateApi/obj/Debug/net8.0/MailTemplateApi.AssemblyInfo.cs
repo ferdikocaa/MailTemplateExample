@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MailTemplateApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bee9560c0701a8ee782d6ca4d389b46fd6743a79")]
 [assembly: System.Reflection.AssemblyProductAttribute("MailTemplateApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MailTemplateApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
