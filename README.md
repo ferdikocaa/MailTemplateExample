@@ -11,7 +11,6 @@ Bu proje, HTML formatındaki e-posta şablonlarını yönetmek, düzenlemek ve d
 - 💾 **Fiziksel Kayıt**: Şablonları `wwwroot/templates` klasöründe `.html` dosyası olarak kaydeder.  
 - 🔄 **Dinamik İçerik Desteği**: `{{Name}}`, `{{ActivationLink}}`, `{{Company}}` gibi değişkenleri runtime’da doldurabilir.  
 - 🧪 **Fake Mail Gönderimi**: Gönderim işlemini simüle eder ve çıktı olarak kaydeder.  
-- 📊 **Açılma Takibi (Future Feature)**: Mail açılma istatistiğini izlemek için tracking pixel mantığı planlanmıştır.
 
 ---
 
